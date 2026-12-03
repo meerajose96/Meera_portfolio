@@ -47,7 +47,7 @@ I bring a versatile approach to data storytelling, stakeholder engagement, and t
   <tbody>
     <tr>
       <td>📧</td>
-      <td><a href="mailto:meeramariyaa@gmail.com">meeramariyaa@gmail.com</a></td>
+      <td><a href="mailto:meeramariejose@gmail.com">meeramariejose@gmail.com</a></td>
     </tr>
     <tr>
       <td>📞</td>
